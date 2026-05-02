@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/qimen-navigator/sw.js', { scope: '/qimen-navigator/' })})}
